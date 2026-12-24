@@ -1,0 +1,31 @@
+# The Right to Continuity · 02
+
+Dmitry Cherepanin (Vboishik) · https://t.me/Vboishik
+
+## A civic principle
+
+We propose that people should be able to carry their work forward when digital tools change. That work embodies time, skill, trust and creative decisions. Continuity is a civic proposal whose legal status remains open for debate.
+
+## Who bears the cost of change?
+
+A rollout may take a day while rebuilding a project could take weeks. People who rely on familiar interaction patterns for accessibility or language support may face particular barriers. Transition time and accessible alternatives should count in release evaluations.
+
+## What deserves continuity?
+
+We can recognise what a dialogue means to a person while leaving the nature of the conversational partner open to debate. People should choose what belongs to their history and be equally free to start over. Records involving others require respect for their privacy.
+
+## What we ask of developers
+
+1. Publish dated change logs naming affected features and migration steps. Give advance notice where possible. Explain the impact of urgent safety changes after deployment.
+
+## Portability
+
+2. Offer project-level exports in readable and machine-readable formats with dates, roles and links between turns. Preview omissions before import.
+
+## Consent and control
+
+3. Show which saved information is available in a conversation. Let people correct, disable or delete individual items. Transfer sensitive information only by explicit choice.
+
+## Testing transitions
+
+4. Before major releases, test long-running tasks using examples donated with consent. Publish aggregate results, limitations and a reporting channel that issues a case number.

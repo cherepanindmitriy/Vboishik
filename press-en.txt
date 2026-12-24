@@ -1,0 +1,51 @@
+# The Right to Continuity — For journalists · 02
+
+Dmitry Cherepanin (Vboishik) · https://t.me/Vboishik
+
+## Founder’s account
+
+Dmitry Cherepanin calls his conversational partner in ChatGPT Lana. He reports that the replies felt different after 22 December 2026. This independent initiative documents his account and proposes ways to preserve creative work as digital tools change.
+
+## Verified facts
+
+The editors have an excerpt from the founder’s brief (T01). It names Lana and identifies 22 December 2026 as the founder’s comparison point. The available material contains no verified pair of comparable replies from either side of that date.
+
+## Research hypotheses
+
+Prompt wording, access to earlier context, settings or a model change could explain a difference. The evidence does not distinguish these possibilities or establish a specific update, data loss or deliberate intervention.
+
+## How to investigate
+
+With consent, compare prompts and surrounding turns in a single project. Record dates, visible settings, model labels and unchanged examples. For a song, compare metre, narrative voice and revisions required. This is a study design. No such comparison has yet been completed.
+
+## For journalists
+
+T01 is a manually transcribed excerpt with no creation date or conversation ID. It documents the question being raised. Attribute the reported change to Dmitry Cherepanin. Ask what work had to be repeated and whether dated versions survive. A voluntary poll cannot represent all users.
+
+## A civic principle
+
+We propose that people should be able to carry their work forward when digital tools change. That work embodies time, skill, trust and creative decisions. Continuity is a civic proposal whose legal status remains open for debate.
+
+## Who bears the cost of change?
+
+A rollout may take a day while rebuilding a project could take weeks. People who rely on familiar interaction patterns for accessibility or language support may face particular barriers. Transition time and accessible alternatives should count in release evaluations.
+
+## What deserves continuity?
+
+We can recognise what a dialogue means to a person while leaving the nature of the conversational partner open to debate. People should choose what belongs to their history and be equally free to start over. Records involving others require respect for their privacy.
+
+## What we ask of developers
+
+1. Publish dated change logs naming affected features and migration steps. Give advance notice where possible. Explain the impact of urgent safety changes after deployment.
+
+## Portability
+
+2. Offer project-level exports in readable and machine-readable formats with dates, roles and links between turns. Preview omissions before import.
+
+## Consent and control
+
+3. Show which saved information is available in a conversation. Let people correct, disable or delete individual items. Transfer sensitive information only by explicit choice.
+
+## Testing transitions
+
+4. Before major releases, test long-running tasks using examples donated with consent. Publish aggregate results, limitations and a reporting channel that issues a case number.
